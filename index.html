@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حكايات من الأرشيف — حكايات حقيقية من تاريخ مصر</title>
+<meta name="description" content="حكايات حقيقية من تاريخ مصر بالمصري، حلقة جديدة كل يوم ٩ مساءً. ابدأ من الحلقة الأولى وتابع القناة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="حكايات من الأرشيف">
+<meta property="og:description" content="حكايات حقيقية من تاريخ مصر بالمصري — حلقة كل يوم ٩ مساءً.">
+<meta property="og:image" content="https://mohamedelsayed16399-bit.github.io/hikayat-series/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12100E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12100E;
+    --ink-2:#1B1714;
+    --gold:#C9A227;
+    --gold-soft:#E0BE55;
+    --cream:#EEE8DA;
+    --muted:#A79C88;
+    --line:rgba(201,162,39,.22);
+    --radius:14px;
+    --page:480px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(201,162,39,.10), transparent 60%),
+      radial-gradient(900px 500px at 10% 110%, rgba(201,162,39,.06), transparent 60%),
+      var(--ink);
+    color:var(--cream);
+    font-family:"Cairo", "Segoe UI", Tahoma, "Noto Naskh Arabic", system-ui, sans-serif;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--page);margin:0 auto;padding:22px 18px 40px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:6px 0 18px}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:16px}
+  .mark{
+    width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+    background:linear-gradient(160deg,var(--gold-soft),#8E6F12);
+    display:grid;place-items:center;
+    box-shadow:0 2px 0 rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.18);
+  }
+  .mark svg{width:20px;height:20px;display:block}
+  .brand-name{font-weight:800;font-size:15px;letter-spacing:.2px}
+  .brand-sub{font-size:11.5px;color:var(--muted);line-height:1.2;margin-top:2px}
+  h1{
+    font-size:clamp(23px,6.9vw,30px);
+    line-height:1.42;font-weight:900;margin:0 0 10px;
+    letter-spacing:-.2px;
+  }
+  h1 .hl{color:var(--gold-soft)}
+  .lede{font-size:15px;color:#D8D0C0;margin:0 0 18px;max-width:34ch}
+  .cta{display:grid;gap:10px;margin-bottom:14px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    min-height:52px;padding:0 18px;border-radius:12px;
+    font-family:inherit;font-weight:800;font-size:16px;
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .12s ease, filter .12s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{
+    background:linear-gradient(180deg,var(--gold-soft),#B08A1C);
+    color:#1A1508;
+    box-shadow:0 6px 18px rgba(201,162,39,.22), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .btn-primary:hover{filter:brightness(1.05)}
+  .btn-ghost{
+    background:rgba(238,232,218,.04);
+    color:var(--cream);
+    border-color:var(--line);
+    font-weight:600;font-size:14.5px;min-height:46px;
+  }
+  .btn-ghost:hover{background:rgba(238,232,218,.08)}
+  .btn svg{width:19px;height:19px;flex:0 0 19px}
+  .meta-line{
+    display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+    font-size:12.5px;color:var(--muted);
+  }
+  .dot{width:4px;height:4px;border-radius:50%;background:var(--gold);display:inline-block;vertical-align:middle}
+
+  /* ---------- sections ---------- */
+  section{margin-top:30px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+  h2{
+    font-size:13px;font-weight:800;letter-spacing:1.2px;
+    color:var(--gold);margin:0;
+  }
+  h2 span{display:inline-block;padding-bottom:3px;border-bottom:1px solid var(--line)}
+  .sec-note{font-size:11.5px;color:var(--muted)}
+
+  /* ---------- first episode card ---------- */
+  .first{
+    display:block;border:1px solid var(--line);border-radius:var(--radius);
+    background:linear-gradient(150deg, rgba(201,162,39,.13), rgba(201,162,39,.03) 55%, transparent);
+    padding:16px;
+  }
+  .first:active{background:linear-gradient(150deg, rgba(201,162,39,.2), rgba(201,162,39,.05) 55%, transparent)}
+  .first-top{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+  .pill{
+    font-size:11px;font-weight:700;color:#1A1508;background:var(--gold-soft);
+    border-radius:999px;padding:2px 9px;line-height:1.7;
+  }
+  .dur{font-size:11.5px;color:var(--muted)}
+  .first-title{font-size:17.5px;font-weight:800;line-height:1.5;margin:0 0 6px}
+  .first-desc{font-size:13px;color:#C9C0AE;margin:0 0 12px}
+  .play-row{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--gold-soft)}
+  .play{
+    width:26px;height:26px;border-radius:50%;background:var(--gold-soft);color:#1A1508;
+    display:grid;place-items:center;flex:0 0 26px;
+  }
+  .play svg{width:12px;height:12px;margin-inline-start:1px}
+
+  /* ---------- episode list ---------- */
+  .list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .list li{border-bottom:1px solid var(--line)}
+  .ep{
+    display:flex;align-items:center;gap:13px;padding:14px 2px;
+  }
+  .ep:active{background:rgba(238,232,218,.03)}
+  .ep-ico{
+    width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+    display:grid;place-items:center;
+    background:rgba(201,162,39,.10);
+    border:1px solid var(--line);
+    color:var(--gold-soft);
+  }
+  .ep-ico svg{width:13px;height:13px;margin-inline-start:1px}
+  .ep-body{min-width:0;flex:1}
+  .ep-title{font-size:14.5px;font-weight:600;line-height:1.5;margin:0}
+  .ep-tag{font-size:11px;color:var(--muted);margin-top:3px;display:block}
+  .chev{color:var(--muted);flex:0 0 auto;opacity:.6}
+  .chev svg{width:16px;height:16px;display:block}
+
+  /* ---------- upcoming ---------- */
+  .soon{border:1px dashed var(--line);border-radius:var(--radius);padding:14px 15px;background:rgba(238,232,218,.02)}
+  .soon-row{display:flex;align-items:center;gap:11px;padding:9px 0}
+  .soon-row + .soon-row{border-top:1px solid rgba(201,162,39,.12)}
+  .soon-badge{
+    font-size:10.5px;font-weight:700;color:var(--gold-soft);
+    border:1px solid var(--line);border-radius:999px;padding:1px 8px;flex:0 0 auto;
+  }
+  .soon-title{font-size:13.5px;color:#DCD4C4;line-height:1.5}
+  .soon-foot{font-size:11.5px;color:var(--muted);margin-top:10px}
+
+  /* ---------- about ---------- */
+  .about{font-size:13.5px;color:#CFC7B6}
+  .about p{margin:0 0 10px}
+  .about strong{color:var(--cream);font-weight:700}
+  .facts{
+    display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;
+  }
+  .fact{border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:rgba(238,232,218,.02)}
+  .fact b{display:block;font-size:15px;color:var(--gold-soft);font-weight:800;line-height:1.3}
+  .fact span{font-size:11.5px;color:var(--muted)}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted)}
+  footer a{color:#CFC7B6;text-decoration:underline;text-underline-offset:3px}
+  .foot-links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+  .toast{
+    position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;max-width:86%;
+    background:var(--cream);color:#1A1508;font-size:13px;font-weight:700;
+    padding:9px 16px;border-radius:999px;opacity:0;pointer-events:none;
+    transform:translateY(8px);transition:opacity .2s, transform .2s;
+    box-shadow:0 8px 24px rgba(0,0,0,.4);
+  }
+  .toast.show{opacity:1;transform:translateY(0)}
+
+  @media (min-width:560px){
+    :root{--page:560px}
+    .wrap{padding:28px 24px 48px}
+    .lede{font-size:16px;max-width:none}
+    .cta{grid-template-columns:1.15fr .85fr;align-items:center}
+    .ep-title{font-size:15.5px}
+    .facts{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 10.2 12 5l8 5.2M6.5 10.5V19M12 10.5V19M17.5 10.5V19M3.5 19h17" stroke="#1A1508" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">حكايات من الأرشيف</div>
+        <div class="brand-sub">تاريخ مصر · بالمصري</div>
+      </div>
+    </div>
+
+    <h1>حكاية حقيقية<br>من تاريخ مصر،<br><span class="hl">كل يوم.</span></h1>
+    <p class="lede">من أول هرم في التاريخ لحد حريق القاهرة سنة ١٩٥٢ — قصص حقيقية، متأكدة من مصادرها، ومحكية بالمصري.</p>
+
+    <div class="cta">
+      <a class="btn btn-primary" href="https://www.youtube.com/@mohamedelsayed-o5l4b?sub_confirmation=1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg>
+        تابع القناة على يوتيوب
+      </a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@mohamedelsayed-o5l4b/shorts" target="_blank" rel="noopener">شوف كل الحلقات</a>
+    </div>
+
+    <div class="meta-line">
+      <span>حلقة جديدة كل يوم ٩ مساءً</span>
+      <span>وفيديو طويل كل أسبوع</span>
+    </div>
+  </header>
+
+  <section aria-labelledby="start-h">
+    <div class="sec-head">
+      <h2 id="start-h"><span>ابدأ من الأول</span></h2>
+      <span class="sec-note">الحلقة الأولى</span>
+    </div>
+    <a class="first" href="https://youtu.be/ffuSV7WoRG0" target="_blank" rel="noopener">
+      <div class="first-top">
+        <span class="pill">الحلقة ١</span>
+        <span class="dur">٢:١٨ دقيقة</span>
+      </div>
+      <h3 class="first-title">رحلة مصر للطيران ٨٦٤: الكابتن شاف نور مدرج… وطلع مصنع</h3>
+      <p class="first-desc">أشهر حكاية في تاريخ الطيران المصري، من أول دقيقة لآخرها.</p>
+      <span class="play-row">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        اتفرج على الحلقة الأولى
+      </span>
+    </a>
+  </section>
+
+  <section aria-labelledby="latest-h">
+    <div class="sec-head">
+      <h2 id="latest-h"><span>آخر الحلقات</span></h2>
+      <a class="sec-note" href="https://www.youtube.com/@mohamedelsayed-o5l4b/shorts" target="_blank" rel="noopener">الكل ←</a>
+    </div>
+    <ul class="list">
+      <li><a class="ep" href="https://www.youtube.com/shorts/R8U-SsoUZII" target="_blank" rel="noopener">
+        <span class="ep-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="ep-body"><span class="ep-title">يوم اتحرقت القاهرة في ١٠ ساعات</span><span class="ep-tag">حريق القاهرة · ٢٦ يناير ١٩٥٢</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li><a class="ep" href="https://www.youtube.com/shorts/tVNmY4Wnl8w" target="_blank" rel="noopener">
+        <span class="ep-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="ep-body"><span class="ep-title">حمامة دنشواي اللي شنقت أربع فلاحين</span><span class="ep-tag">دنشواي · ١٩٠٦</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li><a class="ep" href="https://www.youtube.com/shorts/yaeGHfCuR68" target="_blank" rel="noopener">
+        <span class="ep-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="ep-body"><span class="ep-title">بناة الهرم كانوا بياخدوا خبز وجعة</span><span class="ep-tag">مقابر العمال · الجيزة</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li><a class="ep" href="https://www.youtube.com/shorts/C8MgudAWcI0" target="_blank" rel="noopener">
+        <span class="ep-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="ep-body"><span class="ep-title">عاصمة عاشت عقدين بس… وبعدين اتهجرت</span><span class="ep-tag">العاصمة الإدارية · مصر القديمة</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li><a class="ep" href="https://www.youtube.com/shorts/d6qY6TXx6Gw" target="_blank" rel="noopener">
+        <span class="ep-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="ep-body"><span class="ep-title">المومياء اللي سافرت بجواز سفر</span><span class="ep-tag">رمسيس الثاني · باريس ١٩٧٦</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+      <li><a class="ep" href="https://www.youtube.com/shorts/imiZ_MHSLrU" target="_blank" rel="noopener">
+        <span class="ep-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="ep-body"><span class="ep-title">أول إضراب في تاريخ العالم كان في مصر</span><span class="ep-tag">دير المدينة · ١١٥٠ ق.م</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="soon-h">
+    <div class="sec-head">
+      <h2 id="soon-h"><span>اللي جاي</span></h2>
+      <span class="sec-note">قيد التحضير</span>
+    </div>
+    <div class="soon">
+      <div class="soon-row">
+        <span class="soon-badge">قريب</span>
+        <span class="soon-title">القطر اللي سبق قناة السويس بإحداشر سنة</span>
+      </div>
+      <div class="soon-row">
+        <span class="soon-badge">قريب</span>
+        <span class="soon-title">عايدة: أوبرا اتكتبت لمصر، ومؤلفها عمره ما شافها</span>
+      </div>
+      <p class="soon-foot">الحلقة بتنزل ٩ مساءً كل يوم على القناة، والصفحة دي بتتحدّث معاها.</p>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about-h">
+    <div class="sec-head"><h2 id="about-h"><span>إيه الحكاية؟</span></h2></div>
+    <p>القناة دي بتاخد حكاية واحدة من تاريخ مصر كل يوم، وتقولها في دقيقتين بالمصري — من غير مبالغة ومن غير كلام مش متأكدين منه.</p>
+    <p><strong>كل رقم في الحلقة ليه مصدر.</strong> الصور من أرشيفات مفتوحة (زي ويكيميديا كومنز)، والمعلومة بتتقارن بأكتر من مصدر قبل ما تنزل. والتعليق صوت مولّد بالذكاء الاصطناعي، وده مكتوب في وصف كل فيديو.</p>
+    <div class="facts">
+      <div class="fact"><b>حكاية كل يوم</b><span>٩ مساءً بتوقيت القاهرة</span></div>
+      <div class="fact"><b>دقيقتين</b><span>طول الحلقة</span></div>
+      <div class="fact"><b>فيديو طويل</b><span>كل أسبوع</span></div>
+      <div class="fact"><b>بالمصري</b><span>مش فصحى</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-links">
+      <a href="https://www.youtube.com/@mohamedelsayed-o5l4b" target="_blank" rel="noopener">القناة على يوتيوب</a>
+      <a href="https://www.youtube.com/@mohamedelsayed-o5l4b/shorts" target="_blank" rel="noopener">كل الحلقات</a>
+      <a href="#" id="share-link">ابعت الصفحة لحد</a>
+    </div>
+    <p>الصفحة دي مفيش فيها كوكيز ولا تتبع — مجرد لينكات للقناة.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">اتنسخ اللينك</div>
+
+<script>
+  (function(){
+    var link = document.getElementById('share-link');
+    var toast = document.getElementById('toast');
+    function show(msg){
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+    }
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var url = location.href;
+      if (navigator.share) {
+        navigator.share({ title: 'حكايات من الأرشيف', text: 'حكايات حقيقية من تاريخ مصر، كل يوم حكاية.', url: url }).catch(function(){});
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){ show('اتنسخ اللينك'); }, function(){ show('مقدرتش أنسخ'); });
+      } else {
+        show(url);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
